@@ -40,7 +40,7 @@ source = "dagger.io/sdk/php@v1.4"
 module = "php-sdk"
 
 [modules.java-sdk]
-source = "dagger.io/sdk/java@v1.6"
+source = "dagger.io/sdk/java@v1.7.0"
 
 [sdks.java]
 module = "java-sdk"

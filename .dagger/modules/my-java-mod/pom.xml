@@ -380,6 +380,29 @@
                 </plugins>
             </build>
         </profile>
+        <!-- dagger-java-sdk sdk: the Dagger Java SDK, core and, for a module, the annotation processor. DO NOT EDIT. -->
+        <profile>
+            <id>dagger-sdk</id>
+            <activation>
+                <property>
+                    <name>!dagger.sdk.skip</name>
+                </property>
+            </activation>
+            <dependencies>
+                <dependency>
+                    <groupId>io.dagger</groupId>
+                    <artifactId>dagger-clients-core</artifactId>
+                    <version>1.0.0-beta.32</version>
+                </dependency>
+                <dependency>
+                    <groupId>io.dagger</groupId>
+                    <artifactId>dagger-java-annotation-processor</artifactId>
+                    <version>1.0.0-beta.32</version>
+                    <scope>provided</scope>
+                </dependency>
+            </dependencies>
+        </profile>
+        <!-- /dagger-java-sdk sdk -->
         <!-- dagger-java-sdk clients: generated from the project's clients. DO NOT EDIT. -->
         <profile>
             <id>dagger-clients</id>
