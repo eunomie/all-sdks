@@ -1,0 +1,46 @@
+{
+  "lib/my_ruby_mod.rb": [
+    {
+      "class": "MyRubyMod",
+      "nesting": [
+        "MyRubyMod"
+      ],
+      "fields": {
+        "source": {
+          "line": 12,
+          "type": "Dagger::Clients::Core::Directory"
+        },
+        "base_image_address": {
+          "line": 13,
+          "type": "String"
+        }
+      },
+      "methods": {
+        "container": {
+          "line": 24,
+          "params": [],
+          "returns": "Dagger::Clients::Core::Container"
+        }
+      },
+      "singleton_methods": {
+        "create": {
+          "line": 17,
+          "params": [
+            {
+              "name": "ws",
+              "type": "Dagger::Clients::Core::Workspace"
+            },
+            {
+              "name": "base_image_address",
+              "type": "String",
+              "default": {
+                "value": "alpine:3.24"
+              }
+            }
+          ],
+          "returns": "MyRubyMod"
+        }
+      }
+    }
+  ]
+}

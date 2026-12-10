@@ -50,3 +50,45 @@ source = "dagger.io/sdk/typescript@v1.3"
 
 [sdks.typescript]
 module = "typescript-sdk"
+
+[modules.my-go-mod]
+source = ".dagger/modules/my-go-mod"
+
+[sdks.go.scopes.".dagger/modules/my-go-mod"]
+is-module = true
+name = "my-go-mod"
+
+[modules.my-ts-mod]
+source = ".dagger/modules/my-ts-mod"
+
+[sdks.typescript.scopes.".dagger/modules/my-ts-mod"]
+is-module = true
+name = "my-ts-mod"
+
+[modules.my-py-mod]
+source = ".dagger/modules/my-py-mod"
+
+[sdks.python.scopes.".dagger/modules/my-py-mod"]
+is-module = true
+name = "my-py-mod"
+
+[modules.my-java-mod]
+source = ".dagger/modules/my-java-mod"
+
+[sdks.java.scopes.".dagger/modules/my-java-mod"]
+is-module = true
+name = "my-java-mod"
+
+[modules.my-php-mod]
+source = ".dagger/modules/my-php-mod"
+
+[sdks.php.scopes.".dagger/modules/my-php-mod"]
+is-module = true
+name = "my-php-mod"
+
+[modules.my-ruby-mod]
+source = ".dagger/modules/my-ruby-mod"
+
+[sdks.ruby.scopes.".dagger/modules/my-ruby-mod"]
+is-module = true
+name = "my-ruby-mod"

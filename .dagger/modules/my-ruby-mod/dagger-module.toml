@@ -1,0 +1,5 @@
+name = "my-ruby-mod"
+
+[entrypoint]
+kind = "dang"
+source = "./sdk/entrypoint"

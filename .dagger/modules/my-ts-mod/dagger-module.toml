@@ -1,0 +1,5 @@
+name = "my-ts-mod"
+
+[entrypoint]
+kind = "dang"
+source = "./entrypoint"
