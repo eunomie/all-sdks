@@ -15,8 +15,6 @@ type RubyModuleBuild {
       "Gemfile",
       "Gemfile.lock",
       "dagger.gemfile",
-      "sdk/dagger-sdk.gemspec",
-      "clients/core/dagger-clients-core.gemspec",
       "clients/roots/dagger-clients-roots.gemspec",
       "clients/greetings/dagger-clients-greetings.gemspec",
     ].reduce(directory) { files, path =>

@@ -16,7 +16,7 @@ is-module = true
 clients = ["github.com/eunomie/daggerverse/glow"]
 
 [modules.ruby-sdk]
-source = "dagger.io/sdk/ruby@v1.5.0"
+source = "dagger.io/sdk/ruby@v1.6.0"
 
 [sdks.ruby]
 module = "ruby-sdk"
