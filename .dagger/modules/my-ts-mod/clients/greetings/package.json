@@ -8,6 +8,7 @@
     ".": "./greetings.gen.ts"
   },
   "dependencies": {
-    "@dagger.io/dagger": "file:../dagger"
+    "@dagger.io/core": ">=1.0.0-beta.28 <1.0.0-beta.29",
+    "@dagger.io/session": "1.0.0-beta.4"
   }
 }
