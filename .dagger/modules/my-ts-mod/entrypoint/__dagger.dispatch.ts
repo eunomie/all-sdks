@@ -81,6 +81,13 @@ async function invoke(
           const __result = await __parent.container()
           return await (__result).id()
         }
+
+        case "sayHello": {
+          const __parent = rebuildMyTsMod(parentJson)
+          const __arg_name = args["name"] === undefined || args["name"] === null ? args["name"] : args["name"]
+          const __result = await __parent.sayHello(__arg_name)
+          return __result
+        }
         default:
           throw new Error(`unknown function ${fnName} on MyTsMod`)
       }

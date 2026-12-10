@@ -2,3 +2,4 @@
 gem "dagger-sdk", path: "sdk"
 gem "dagger-clients-core", path: "clients/core"
 gem "dagger-clients-roots", path: "clients/roots"
+gem "dagger-clients-greetings", path: "clients/greetings"

@@ -8,6 +8,7 @@ module Dagger
       private
 
       def core: (?session: ::Dagger::Session?) -> ::Dagger::Clients::Core::Query
+      def greetings: (?session: ::Dagger::Session?) -> ::Dagger::Clients::Greetings::Greetings
     end
   end
 end

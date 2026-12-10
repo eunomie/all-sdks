@@ -20,6 +20,16 @@
           "line": 24,
           "params": [],
           "returns": "Dagger::Clients::Core::Container"
+        },
+        "say_hello": {
+          "line": 32,
+          "params": [
+            {
+              "name": "name",
+              "type": "String"
+            }
+          ],
+          "returns": "String"
         }
       },
       "singleton_methods": {

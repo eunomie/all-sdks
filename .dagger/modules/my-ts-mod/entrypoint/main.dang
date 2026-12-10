@@ -33,17 +33,22 @@ type Entrypoint implements ModuleEntrypoint {
   pub types: [TypeDef!]! {
     [
       typeDef
-        .withObject("MyTsMod", sourceMap: sourceMap("src/index.ts", 4, 14))
+        .withObject("MyTsMod", sourceMap: sourceMap("src/index.ts", 5, 14))
         .withFunction(
           function("container", typeDef.withObject("Container"))
             .withDescription("A container with the source mounted, ready to build on.")
-            .withSourceMap(sourceMap("src/index.ts", 23, 3)),
+            .withSourceMap(sourceMap("src/index.ts", 24, 3)),
         )
-        .withField("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("src/index.ts", 7, 3))
+        .withFunction(
+          function("sayHello", typeDef.withKind(TypeDefKind.STRING_KIND))
+            .withSourceMap(sourceMap("src/index.ts", 33, 9))
+            .withArg("name", typeDef.withKind(TypeDefKind.STRING_KIND), sourceMap: sourceMap("src/index.ts", 33, 18)),
+        )
+        .withField("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("src/index.ts", 8, 3))
         .withConstructor(
           function("", typeDef.withObject("MyTsMod"))
-            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("src/index.ts", 12, 5))
-            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON), sourceMap: sourceMap("src/index.ts", 13, 5)),
+            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("src/index.ts", 13, 5))
+            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON), sourceMap: sourceMap("src/index.ts", 14, 5)),
         ),
     ]
   }

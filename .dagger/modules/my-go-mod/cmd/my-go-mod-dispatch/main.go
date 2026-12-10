@@ -46,6 +46,7 @@ type functionSpec struct {
 var functions = []functionSpec{
 	{Name: "myGoMod", Receiver: "MyGoMod", FnName: "", Args: map[string]argumentSpec{"ws": {Required: false, Default: "", Encoding: "string"}, "baseImageAddress": {Required: false, Default: "\"alpine:3.21\"", Encoding: "string"}}},
 	{Name: "container", Receiver: "MyGoMod", FnName: "Container", Args: map[string]argumentSpec{}},
+	{Name: "sayHello", Receiver: "MyGoMod", FnName: "SayHello", Args: map[string]argumentSpec{"name": {Required: true, Default: "", Encoding: "string"}}},
 }
 
 func main() {

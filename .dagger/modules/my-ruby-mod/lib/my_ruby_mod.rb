@@ -26,4 +26,13 @@ class MyRubyMod
         .with_directory(path: "/src", source:)
         .with_workdir(path: "/src")
   end
+
+  function
+  #: (name: String) -> String
+  def say_hello(name:)
+    msg = greetings.hello(name: name)
+    container
+      .with_exec(args: ["echo", msg])
+      .combined_output
+  end
 end

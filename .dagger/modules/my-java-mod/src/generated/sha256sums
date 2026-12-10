@@ -132,6 +132,7 @@ fe02d9726a5ab4c8320461f8aa9149c985bf55876cfb7d7f3d87b605ba745404  clients/core/s
 7559e0385db79904fa1d5315f1a6cefdb614a859a7bb1d63d0f46e3ad0047a97  clients/core/src/main/java/io/dagger/client/modules/core/WorkspaceModule.java
 916881ec9a314b660612192658a29416a0c9b926c2a471ce75eba1e4c6dc7c8c  clients/core/src/main/java/io/dagger/client/modules/core/WorkspaceModuleSetting.java
 cdb69a87d208eb1105c98941e6b61033c6504778d76205d59255cd76fe759158  clients/core/src/main/java/io/dagger/client/modules/core/WorkspaceSdk.java
+cfa54998109672cdf74b9be110f2b380b498e971431966fe90e5daaea5ee710d  clients/greetings/src/main/java/io/dagger/client/modules/greetings/Greetings.java
 788c7c9701bc861fca53db732574d15d891a0588cf00ce6b98722ee75c97ac44  sdk/src/main/java/io/dagger/client/Arguments.java
 c2b3a606643ab90297174817b5fa25ff6a6633a2d60aadd31b4bdf3eb9b4b555  sdk/src/main/java/io/dagger/client/Dagger.java
 b964936575d3ba367f84ac27634e498a3135a71a21119914f0c5d27074873fa3  sdk/src/main/java/io/dagger/client/FieldsStrategy.java
@@ -196,5 +197,5 @@ a5d757dfc6ba572a6e20a1e95f52713078b3d5540e53ad804f5d9e72c48d00dd  sdk/src/proces
 7a4c0ea5239dd47d2f0f5cc78a0eb14ab6d9230845889177b104c5f42eb881e1  sdk/src/processor/resources/META-INF/services/javax.annotation.processing.Processor
 4fb2803e5634a1ed714e753178629c368f53c9ca8ce409ef5289d3497d64cfc8  src/generated/dang/entrypoint/build.dang
 3688d2232e5df189a25fcaf7b0c72f47f0b921a91742aec39383b14d0731cbc3  src/generated/dang/entrypoint/dang.toml
-ac62bb45f1b967107b7342e43c5c642778d541f5a69c2a585cf3a86c6f40ecf3  src/generated/dang/entrypoint/main.dang
-8c5382094b01ea01d00da035f3e5ce9cd8edd4299935825e059c3f4ef7c067b1  src/generated/java/io/dagger/gen/entrypoint/Entrypoint.java
+ff184964fdb9077d70556dbbe059ac5554cec4cfbcd11e795b10e9e32f0b71c9  src/generated/dang/entrypoint/main.dang
+1e5fa43151f43211a41970f9907b924c4e2186aec07121adf6e9b491a6b57822  src/generated/java/io/dagger/gen/entrypoint/Entrypoint.java

@@ -57,6 +57,7 @@ source = ".dagger/modules/my-go-mod"
 [sdks.go.scopes.".dagger/modules/my-go-mod"]
 is-module = true
 name = "my-go-mod"
+clients = ["./modules/greetings"]
 
 [modules.my-ts-mod]
 source = ".dagger/modules/my-ts-mod"
@@ -64,6 +65,7 @@ source = ".dagger/modules/my-ts-mod"
 [sdks.typescript.scopes.".dagger/modules/my-ts-mod"]
 is-module = true
 name = "my-ts-mod"
+clients = ["./modules/greetings"]
 
 [modules.my-py-mod]
 source = ".dagger/modules/my-py-mod"
@@ -71,6 +73,7 @@ source = ".dagger/modules/my-py-mod"
 [sdks.python.scopes.".dagger/modules/my-py-mod"]
 is-module = true
 name = "my-py-mod"
+clients = ["./modules/greetings"]
 
 [modules.my-java-mod]
 source = ".dagger/modules/my-java-mod"
@@ -78,6 +81,7 @@ source = ".dagger/modules/my-java-mod"
 [sdks.java.scopes.".dagger/modules/my-java-mod"]
 is-module = true
 name = "my-java-mod"
+clients = ["./modules/greetings"]
 
 [modules.my-php-mod]
 source = ".dagger/modules/my-php-mod"
@@ -85,6 +89,7 @@ source = ".dagger/modules/my-php-mod"
 [sdks.php.scopes.".dagger/modules/my-php-mod"]
 is-module = true
 name = "my-php-mod"
+clients = ["./modules/greetings"]
 
 [modules.my-ruby-mod]
 source = ".dagger/modules/my-ruby-mod"
@@ -92,3 +97,4 @@ source = ".dagger/modules/my-ruby-mod"
 [sdks.ruby.scopes.".dagger/modules/my-ruby-mod"]
 is-module = true
 name = "my-ruby-mod"
+clients = ["./modules/greetings"]

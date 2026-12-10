@@ -33,6 +33,16 @@ public class Entrypoint {
         MyJavaMod obj = (MyJavaMod) JsonConverter.fromJSON(parentJson, clazz);
         Container res = obj.container();
         return JsonConverter.toJSON(res);
+      } else if (fnName.equals("sayHello")) {
+        Class clazz = Class.forName("io.dagger.modules.myjavamod.MyJavaMod");
+        MyJavaMod obj = (MyJavaMod) JsonConverter.fromJSON(parentJson, clazz);
+        String name = null;
+        if (inputArgs.get("name") != null) {
+          name = JsonConverter.fromJSON(inputArgs.get("name"), String.class);
+        }
+        Objects.requireNonNull(name, "name must not be null");
+        String res = obj.sayHello(name);
+        return JsonConverter.toJSON(res);
       } if (fnName.equals("")) {
         Workspace ws = null;
         if (inputArgs.get("ws") != null) {

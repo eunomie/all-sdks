@@ -1,4 +1,5 @@
 import { dag, Workspace, Directory, Container, object, func } from "@dagger.io/dagger"
+import { greetings } from "@dagger.io/greetings"
 
 @object()
 export class MyTsMod {
@@ -26,5 +27,14 @@ export class MyTsMod {
       .from(this.baseImageAddress)
       .withDirectory("/src", this.source)
       .withWorkdir("/src")
+  }
+
+  @func()
+  async sayHello(name: string): string {
+    let msg = await greetings().hello(name)
+    return this
+      .container()
+      .withExec(["echo", msg])
+      .combinedOutput()
   }
 }

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from dagger import function, object_type
 from dagger_clients.core import Container, Directory, Workspace, core
+from dagger_clients.greetings import greetings
 
 
 @object_type
@@ -37,3 +38,8 @@ class MyPyMod:
             .with_directory("/src", self.source)
             .with_workdir("/src")
         )
+
+    @function
+    async def say_hello(self, name: str) -> str:
+      msg = await greetings().hello(name)
+      return await self.container().with_exec(["echo", msg]).combined_output()

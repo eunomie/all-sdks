@@ -380,5 +380,36 @@
                 </plugins>
             </build>
         </profile>
+        <!-- dagger-java-sdk clients: generated from the project's clients. DO NOT EDIT. -->
+        <profile>
+            <id>dagger-clients</id>
+            <activation>
+                <property>
+                    <name>!dagger.clients.skip</name>
+                </property>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.codehaus.mojo</groupId>
+                        <artifactId>build-helper-maven-plugin</artifactId>
+                        <executions>
+                            <execution>
+                                <id>add-dagger-client-sources</id>
+                                <goals>
+                                    <goal>add-source</goal>
+                                </goals>
+                                <configuration>
+                                    <sources>
+                                        <source>clients/greetings/src/main/java</source>
+                                    </sources>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+        <!-- /dagger-java-sdk clients -->
     </profiles>
 </project>

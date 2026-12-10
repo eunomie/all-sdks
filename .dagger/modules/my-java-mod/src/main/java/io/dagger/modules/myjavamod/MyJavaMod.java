@@ -1,6 +1,7 @@
 package io.dagger.modules.myjavamod;
 
 import static io.dagger.client.modules.core.Core.core;
+import static io.dagger.client.modules.greetings.Greetings.greetings;
 
 import io.dagger.client.exception.DaggerQueryException;
 import io.dagger.client.modules.core.Container;
@@ -32,5 +33,12 @@ public class MyJavaMod {
     .from(this.baseImageAddress)
     .withDirectory("/src", this.source)
     .withWorkdir("/src");
+  }
+
+  @Function
+  public String sayHello(String name) throws InterruptedException, ExecutionException,
+          DaggerQueryException {
+    String msg = greetings().hello(name);
+    return this.container().withExec(List.of("echo", msg)).combinedOutput();
   }
 }

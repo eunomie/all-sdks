@@ -2,6 +2,7 @@
   "type": "module",
   "dependencies": {
     "@dagger.io/dagger": "file:./clients/dagger",
+    "@dagger.io/greetings": "file:./clients/greetings",
     "typescript": "5.9.3"
   },
   "devDependencies": {

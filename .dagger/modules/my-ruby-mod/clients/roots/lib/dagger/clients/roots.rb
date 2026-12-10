@@ -2,16 +2,21 @@
 
 require "dagger"
 require "dagger/clients/core"
+require "dagger/clients/greetings"
 
 module Dagger
   module Clients
     module Roots
       # The client each method stands for.
-      def self.clients = { core: "core" }.freeze
+      def self.clients = { core: "core", greetings: "greetings" }.freeze
 
       private
 
       def core(session: nil) = ::Dagger::Clients::Core.core(session:)
+
+      def greetings(session: nil)
+        ::Dagger::Clients::Greetings.greetings(session:)
+      end
     end
   end
 end

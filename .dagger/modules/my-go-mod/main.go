@@ -1,7 +1,11 @@
 package my_go_mod
 
 import (
+	"context"
+
 	"dagger.io/dagger/core"
+
+	"dagger/my-go-mod/internal/dagger/clients/greetings"
 )
 
 type MyGoMod struct {
@@ -31,4 +35,16 @@ func (m *MyGoMod) Container() *core.Container {
 		From(m.BaseImageAddress).
 		WithDirectory("/src", m.Source).
 		WithWorkdir("/src")
+}
+
+func (m *MyGoMod) SayHello(ctx context.Context, name string) (string, error) {
+	msg, err := greetings.New().Hello(ctx, name)
+	if err != nil {
+		return "", err
+	}
+
+	return m.
+		Container().
+		WithExec([]string{"echo", msg}).
+		CombinedOutput(ctx)
 }

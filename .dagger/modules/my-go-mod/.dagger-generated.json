@@ -1,9 +1,9 @@
 {
   "version": 1,
   "files": {
-    "cmd/my-go-mod-dispatch/main.go": "2f496a7006b96119b23dee6102343d014c127884700d99a3a61dccdc34be499c",
-    "dagger.gen.go": "6fe6d6360047f74b26af36bd2a1e3bbd1ba60ea9d610b2ad3e76104072f48960",
+    "cmd/my-go-mod-dispatch/main.go": "158f35f1868299b97d4313ea59cc5e97f15a1def1cbf4fc7b6d2c0c7bd3de771",
+    "dagger.gen.go": "8abdfffc2024e337116263efda74424e82a6a411b7c1823ee66c33c6faf8ca46",
     "internal/dagger/dagger.gen.go": "c5c37bff47e076929acd1d420db61a264cf2a9bc0d0f19d186d9ca00789ea385",
-    "internal/dagger/entrypoint/main.dang": "a70a67b6fd9ba61b25283ec82de1834b66f21e865899ae46e0f20ac4294d6602"
+    "internal/dagger/entrypoint/main.dang": "614a7d2d99fc88e24ea25d8945db94755a3a4353b99859978ce5387f3d776a9f"
   }
 }

@@ -25,18 +25,23 @@ type Entrypoint implements ModuleEntrypoint {
 
   pub types: [TypeDef!]! {
     [
-      typeDef.withObject("MyGoMod", sourceMap: sourceMap("main.go", 7, 6))
+      typeDef.withObject("MyGoMod", sourceMap: sourceMap("main.go", 11, 6))
         .withFunction(
           function("Container", typeDef.withObject("Container"))
             .withDescription("A container with the source mounted, ready to build on.")
-            .withSourceMap(sourceMap("main.go", 29, 1))
+            .withSourceMap(sourceMap("main.go", 33, 1))
         )
-        .withField("BaseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("main.go", 9, 2))
+        .withFunction(
+          function("SayHello", typeDef.withKind(TypeDefKind.STRING_KIND))
+            .withSourceMap(sourceMap("main.go", 40, 1))
+            .withArg("name", typeDef.withKind(TypeDefKind.STRING_KIND), sourceMap: sourceMap("main.go", 40, 49))
+        )
+        .withField("BaseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("main.go", 13, 2))
         .withConstructor(
           function("", typeDef.withObject("MyGoMod"))
-            .withSourceMap(sourceMap("main.go", 15, 1))
-            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("main.go", 16, 2))
-            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON!), sourceMap: sourceMap("main.go", 18, 2))
+            .withSourceMap(sourceMap("main.go", 19, 1))
+            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("main.go", 20, 2))
+            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON!), sourceMap: sourceMap("main.go", 22, 2))
         )
     ]
   }

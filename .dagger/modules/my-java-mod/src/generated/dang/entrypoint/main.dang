@@ -15,6 +15,10 @@ type Entrypoint implements ModuleEntrypoint {
           function("container", typeDef.withObject("Container"))
             .withDescription("A container with the workspace source, ready to build.")
         )
+        .withFunction(
+          function("sayHello", typeDef.withKind(TypeDefKind.STRING_KIND))
+            .withArg("name", typeDef.withKind(TypeDefKind.STRING_KIND))
+        )
         .withConstructor(
           function("", typeDef.withObject("MyJavaMod"))
             .withArg("ws", typeDef.withObject("Workspace"))

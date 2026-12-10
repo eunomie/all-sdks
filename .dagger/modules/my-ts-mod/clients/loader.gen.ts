@@ -4,8 +4,11 @@
  */
 import { Context } from "@dagger.io/dagger"
 import * as __core from "@dagger.io/dagger"
+import "./compat.gen.js"
+import * as __modGreetings from "./greetings/greetings.gen.js"
 
 const __classes: Record<string, any> = {
+  "Greetings": __modGreetings.Greetings,
 }
 
 // Load a core object from its ID via node(id:) and wrap it in the matching

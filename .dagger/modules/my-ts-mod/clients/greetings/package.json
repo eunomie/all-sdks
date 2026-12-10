@@ -1,0 +1,13 @@
+{
+  "name": "@dagger.io/greetings",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "./greetings.gen.ts",
+  "types": "./greetings.gen.ts",
+  "exports": {
+    ".": "./greetings.gen.ts"
+  },
+  "dependencies": {
+    "@dagger.io/dagger": "file:../dagger"
+  }
+}
