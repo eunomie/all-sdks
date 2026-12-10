@@ -1,0 +1,5 @@
+type Greetings {
+  pub hello(name: String!): String! {
+    glow().displayMarkdown("Hello _"+name+"_\n====")
+  }
+}
