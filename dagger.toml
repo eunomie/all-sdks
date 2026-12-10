@@ -22,7 +22,7 @@ source = "dagger.io/sdk/ruby@v1.5.0"
 module = "ruby-sdk"
 
 [modules.python-sdk]
-source = "dagger.io/sdk/python@v1.11"
+source = "dagger.io/sdk/python@v1.12.0"
 
 [sdks.python]
 module = "python-sdk"
