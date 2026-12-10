@@ -14,3 +14,39 @@ module = "dang-sdk"
 [sdks.dang.scopes."modules/greetings"]
 is-module = true
 clients = ["github.com/eunomie/daggerverse/glow"]
+
+[modules.ruby-sdk]
+source = "dagger.io/sdk/ruby@v1.5.0"
+
+[sdks.ruby]
+module = "ruby-sdk"
+
+[modules.python-sdk]
+source = "dagger.io/sdk/python@v1.11"
+
+[sdks.python]
+module = "python-sdk"
+
+[modules.go-sdk]
+source = "dagger.io/sdk/go@v1.11"
+
+[sdks.go]
+module = "go-sdk"
+
+[modules.php-sdk]
+source = "dagger.io/sdk/php@v1.4"
+
+[sdks.php]
+module = "php-sdk"
+
+[modules.java-sdk]
+source = "dagger.io/sdk/java@v1.6"
+
+[sdks.java]
+module = "java-sdk"
+
+[modules.typescript-sdk]
+source = "dagger.io/sdk/typescript@v1.3"
+
+[sdks.typescript]
+module = "typescript-sdk"
