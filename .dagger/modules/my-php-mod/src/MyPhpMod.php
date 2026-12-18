@@ -46,12 +46,9 @@ class MyPhpMod
     public function sayHello(string $name): string
     {
         $msg = GreetingsClient::greetings()->hello($name);
-        echo $msg;
         return $this
             ->container()
-            // it seems strings with escape codes are not well supported there, to be checked
-            //->withExec(['echo', $msg])
-            ->withExec(['echo', $name])
+            ->withExec(['echo', $msg])
             ->combinedOutput();
     }
 }

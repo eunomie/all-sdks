@@ -63,6 +63,361 @@ export class Greetings extends BaseClient { // greetings (../../../../../:0:0)
 }
 
 /**
+ * a DateTime as seen on a clock at a fixed UTC offset: its calendar date and time
+ * of day there
+ */
+export class GreetingsLocalDateTime extends BaseClient { // greetings (../../../../../:0:0)
+  private readonly _id?: ID | undefined = undefined
+  private readonly _dateTime?: string | undefined = undefined
+  private readonly _day?: number | undefined = undefined
+  private readonly _dayKey?: string | undefined = undefined
+  private readonly _hour?: number | undefined = undefined
+  private readonly _millisecond?: number | undefined = undefined
+  private readonly _minute?: number | undefined = undefined
+  private readonly _month?: number | undefined = undefined
+  private readonly _monthName?: string | undefined = undefined
+  private readonly _offsetMinutes?: number | undefined = undefined
+  private readonly _second?: number | undefined = undefined
+  private readonly _string?: string | undefined = undefined
+  private readonly _weekday?: number | undefined = undefined
+  private readonly _weekdayName?: string | undefined = undefined
+  private readonly _year?: number | undefined = undefined
+
+  /**
+   * Constructor is used for internal usage only, do not create object from it.
+   */
+   constructor(
+    ctx?: Context,
+     _id?: ID,
+     _dateTime?: string,
+     _day?: number,
+     _dayKey?: string,
+     _hour?: number,
+     _millisecond?: number,
+     _minute?: number,
+     _month?: number,
+     _monthName?: string,
+     _offsetMinutes?: number,
+     _second?: number,
+     _string?: string,
+     _weekday?: number,
+     _weekdayName?: string,
+     _year?: number,
+   ) {
+     super(ctx)
+
+     this._id = _id
+     this._dateTime = _dateTime
+     this._day = _day
+     this._dayKey = _dayKey
+     this._hour = _hour
+     this._millisecond = _millisecond
+     this._minute = _minute
+     this._month = _month
+     this._monthName = _monthName
+     this._offsetMinutes = _offsetMinutes
+     this._second = _second
+     this._string = _string
+     this._weekday = _weekday
+     this._weekdayName = _weekdayName
+     this._year = _year
+   }
+
+  /**
+   * A unique identifier for this GreetingsLocalDateTime.
+   */
+  id = async (): Promise<ID> => {
+    if (this._id) {
+      return this._id
+    }
+
+    const ctx = this._ctx.select(
+      "id",
+    )
+
+    const response: Awaited<ID> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the instant
+   */
+  dateTime = async (): Promise<string> => { // greetings (../../../../../:0:0)
+    if (this._dateTime) {
+      return this._dateTime
+    }
+
+    const ctx = this._ctx.select(
+      "dateTime",
+    )
+
+    const response: Awaited<string> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the day of the month, from 1
+   */
+  day = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._day) {
+      return this._day
+    }
+
+    const ctx = this._ctx.select(
+      "day",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the date as YYYY-MM-DD: a key for bucketing times by local day
+   */
+  dayKey = async (): Promise<string> => { // greetings (../../../../../:0:0)
+    if (this._dayKey) {
+      return this._dayKey
+    }
+
+    const ctx = this._ctx.select(
+      "dayKey",
+    )
+
+    const response: Awaited<string> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the hour, 0 through 23
+   */
+  hour = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._hour) {
+      return this._hour
+    }
+
+    const ctx = this._ctx.select(
+      "hour",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the millisecond, 0 through 999
+   */
+  millisecond = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._millisecond) {
+      return this._millisecond
+    }
+
+    const ctx = this._ctx.select(
+      "millisecond",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the minute, 0 through 59
+   */
+  minute = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._minute) {
+      return this._minute
+    }
+
+    const ctx = this._ctx.select(
+      "minute",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the month, 1 (January) through 12
+   */
+  month = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._month) {
+      return this._month
+    }
+
+    const ctx = this._ctx.select(
+      "month",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the month's English name, January through December
+   */
+  monthName = async (): Promise<string> => { // greetings (../../../../../:0:0)
+    if (this._monthName) {
+      return this._monthName
+    }
+
+    const ctx = this._ctx.select(
+      "monthName",
+    )
+
+    const response: Awaited<string> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * minutes the clock is ahead of UTC, negative behind it; construction raises
+   * unless it is within ±23:59 and the local time within the years 0000 through
+   * 9999
+   */
+  offsetMinutes = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._offsetMinutes) {
+      return this._offsetMinutes
+    }
+
+    const ctx = this._ctx.select(
+      "offsetMinutes",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the second, 0 through 59
+   */
+  second = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._second) {
+      return this._second
+    }
+
+    const ctx = this._ctx.select(
+      "second",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the start of this local day (midnight at this offset), as a LocalDateTime
+   */
+  startOfDay = (): GreetingsLocalDateTime => { // greetings (../../../../../:0:0)
+
+    const ctx = this._ctx.select(
+      "startOfDay",
+    )
+    return new GreetingsLocalDateTime(ctx)
+  }
+
+  /**
+   * the time as RFC 3339 text at this offset (Z for UTC), with milliseconds
+   * only when there are any
+   */
+  string_ = async (): Promise<string> => { // greetings (../../../../../:0:0)
+    if (this._string) {
+      return this._string
+    }
+
+    const ctx = this._ctx.select(
+      "string",
+    )
+
+    const response: Awaited<string> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the day of the week, 0 (Sunday) through 6 (Saturday)
+   */
+  weekday = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._weekday) {
+      return this._weekday
+    }
+
+    const ctx = this._ctx.select(
+      "weekday",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the weekday's English name, Sunday through Saturday
+   */
+  weekdayName = async (): Promise<string> => { // greetings (../../../../../:0:0)
+    if (this._weekdayName) {
+      return this._weekdayName
+    }
+
+    const ctx = this._ctx.select(
+      "weekdayName",
+    )
+
+    const response: Awaited<string> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * the year, 0 through 9999
+   */
+  year = async (): Promise<number> => { // greetings (../../../../../:0:0)
+    if (this._year) {
+      return this._year
+    }
+
+    const ctx = this._ctx.select(
+      "year",
+    )
+
+    const response: Awaited<number> = await ctx.execute()
+
+    
+    return response
+  }
+
+  /**
+   * Call the provided function with current GreetingsLocalDateTime.
+   *
+   * This is useful for reusability and readability by not breaking the calling chain.
+   */
+  with = (arg: (param: GreetingsLocalDateTime) => GreetingsLocalDateTime) => {
+    return arg(this)
+  }
+}
+
+/**
  * The root of the DAG.
  */
 export class Client extends BaseClient {

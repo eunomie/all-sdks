@@ -99,7 +99,7 @@ type Entrypoint implements ModuleEntrypoint {
     }})
     let installed = runtime
       .withEnvVariable("DAGGER_MODULE_CALL_DIGEST", callDigest ?? "")
-      .withEnvVariable("DAGGER_CLIENT_VERSION", "v1.0.0-beta.28")
+      .withEnvVariable("DAGGER_CLIENT_VERSION", coreVersion)
       .sync
     let result = installed
       .withExec(["node", "--no-deprecation", "--enable-source-maps", "entrypoint/__dagger.dispatch.mjs", "engine-call", "/dagger/result.json"], stdin: request)
@@ -181,7 +181,7 @@ type Entrypoint implements ModuleEntrypoint {
   hidden by it.
   """
   let dependencies: Directory! {
-    let src = currentModule.source
+    let src = directory.withDirectory(".", currentModule.source, include: ["package.json", "yarn.lock", ".yarnrc.yml", ".npmrc", "clients/**"])
     let manifest = ["package.json", "yarn.lock", ".yarnrc.yml", ".npmrc"].filter { name => src.exists(name) }
     let clients = src.glob("clients/**").filter { path => path.hasSuffix("/") == false }
     let installContext = (manifest + clients).reduce(directory) { acc, path =>
@@ -193,6 +193,19 @@ type Entrypoint implements ModuleEntrypoint {
       .withDirectory("/deps/node_modules", directory)
       .withExec(["yarn", "install", "--prod"], disableDaggerInDagger: true)
       .directory("/deps/node_modules")
+  }
+
+  """
+  The release of the @dagger.io/core the install resolved, as the module process
+  declares it to the engine.
+
+  The manifest asks for a range, so the bindings are whichever core the install
+  picked, and the engine serves a module process the API of the release it
+  declares. The bundle's release would leave a newer core with calls the engine
+  then refuses. A release newer than the engine's own is capped at the engine's.
+  """
+  let coreVersion: String! {
+    "v" + (JSON.decode(dependencies.file("@dagger.io/core/package.json").contents) :: {{version: String!}}).version!
   }
 
   """

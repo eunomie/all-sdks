@@ -6,7 +6,7 @@
 [modules]
 
 [modules.dang-sdk]
-source = "dagger.io/sdk/dang"
+source = "dagger.io/sdk/dang@v1.1.0"
 
 [sdks.dang]
 module = "dang-sdk"
@@ -16,37 +16,37 @@ is-module = true
 clients = ["github.com/eunomie/daggerverse/glow"]
 
 [modules.ruby-sdk]
-source = "dagger.io/sdk/ruby@v1.6.0"
+source = "dagger.io/sdk/ruby@v1.7.1"
 
 [sdks.ruby]
 module = "ruby-sdk"
 
 [modules.python-sdk]
-source = "dagger.io/sdk/python@v1.12.0"
+source = "dagger.io/sdk/python@v1.13.1"
 
 [sdks.python]
 module = "python-sdk"
 
 [modules.go-sdk]
-source = "dagger.io/sdk/go@v1.12.0"
+source = "dagger.io/sdk/go@v1.14.0"
 
 [sdks.go]
 module = "go-sdk"
 
 [modules.php-sdk]
-source = "dagger.io/sdk/php@v1.5.0"
+source = "dagger.io/sdk/php@v1.7.0"
 
 [sdks.php]
 module = "php-sdk"
 
 [modules.java-sdk]
-source = "dagger.io/sdk/java@v1.7.0"
+source = "dagger.io/sdk/java@v1.8.0"
 
 [sdks.java]
 module = "java-sdk"
 
 [modules.typescript-sdk]
-source = "dagger.io/sdk/typescript@v1.4.0"
+source = "dagger.io/sdk/typescript@main"
 
 [sdks.typescript]
 module = "typescript-sdk"
