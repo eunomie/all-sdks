@@ -98,3 +98,11 @@ source = ".dagger/modules/my-ruby-mod"
 is-module = true
 name = "my-ruby-mod"
 clients = ["./modules/greetings"]
+
+[modules.my-dang-mod]
+source = ".dagger/modules/my-dang-mod"
+
+[sdks.dang.scopes.".dagger/modules/my-dang-mod"]
+is-module = true
+name = "my-dang-mod"
+clients = ["./modules/greetings"]

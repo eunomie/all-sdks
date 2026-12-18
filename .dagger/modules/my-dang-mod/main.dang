@@ -1,0 +1,30 @@
+type MyDangMod {
+  """
+  Image the build runs on.
+  """
+  pub baseImageAddress: String!
+
+  let source: Directory!
+
+  new(ws: Workspace!, baseImageAddress: String! = "alpine:3.21") {
+    self.baseImageAddress = baseImageAddress
+    self.source = ws.directory("/", exclude: ["**/.git", "**/.dagger", "**/vendor"])
+    self
+  }
+
+  """
+  A container with the source mounted, ready to build on.
+  """
+  pub container: Container! {
+    Dagger.container
+      .from(baseImageAddress)
+      .withDirectory("/src", source)
+      .withWorkdir("/src")
+  }
+
+  pub sayHello(name: String!): String! {
+    container
+      .withExec(["echo", greetings.hello(name)])
+      .combinedOutput
+  }
+}
