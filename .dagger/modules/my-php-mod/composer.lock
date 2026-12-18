@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0e7af56350738c0f97d2da6d8e97b3d1",
+    "content-hash": "ece1215094d89bb8599f3245baa1c4bc",
     "packages": [
         {
             "name": "carnage/php-graphql-client",
@@ -71,20 +71,20 @@
         },
         {
             "name": "dagger/clients-core",
-            "version": "v1.0.0-beta.32",
+            "version": "v1.0.0-beta.33",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dagger/dagger-php-clients-core.git",
-                "reference": "6481df42156179d64c508af4d1a27a69e6b5e0ed"
+                "reference": "1d335bb48ab0f90d80df325e24c640845e7d6028"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dagger/dagger-php-clients-core/zipball/6481df42156179d64c508af4d1a27a69e6b5e0ed",
-                "reference": "6481df42156179d64c508af4d1a27a69e6b5e0ed",
+                "url": "https://api.github.com/repos/dagger/dagger-php-clients-core/zipball/1d335bb48ab0f90d80df325e24c640845e7d6028",
+                "reference": "1d335bb48ab0f90d80df325e24c640845e7d6028",
                 "shasum": ""
             },
             "require": {
-                "dagger/dagger": "1.0.0-beta.32",
+                "dagger/dagger": "1.0.0-beta.33",
                 "php": ">=8.2"
             },
             "type": "library",
@@ -101,22 +101,22 @@
             "homepage": "https://dagger.io",
             "support": {
                 "issues": "https://github.com/dagger/dagger-php-clients-core/issues",
-                "source": "https://github.com/dagger/dagger-php-clients-core/tree/v1.0.0-beta.32"
+                "source": "https://github.com/dagger/dagger-php-clients-core/tree/v1.0.0-beta.33"
             },
-            "time": "2026-12-09T11:35:06+00:00"
+            "time": "2026-12-17T15:26:46+00:00"
         },
         {
             "name": "dagger/dagger",
-            "version": "v1.0.0-beta.32",
+            "version": "v1.0.0-beta.33",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dagger/dagger-php-sdk.git",
-                "reference": "5988c77d37eb3a506037b6b3eaa6d4ddaefd3dd6"
+                "reference": "b44dcbbb624c35528aa1ef9b7eb18bec638b78eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dagger/dagger-php-sdk/zipball/5988c77d37eb3a506037b6b3eaa6d4ddaefd3dd6",
-                "reference": "5988c77d37eb3a506037b6b3eaa6d4ddaefd3dd6",
+                "url": "https://api.github.com/repos/dagger/dagger-php-sdk/zipball/b44dcbbb624c35528aa1ef9b7eb18bec638b78eb",
+                "reference": "b44dcbbb624c35528aa1ef9b7eb18bec638b78eb",
                 "shasum": ""
             },
             "require": {
@@ -155,9 +155,9 @@
             "description": "Dagger PHP SDK",
             "homepage": "https://dagger.io",
             "support": {
-                "source": "https://github.com/dagger/dagger-php-sdk/tree/v1.0.0-beta.32"
+                "source": "https://github.com/dagger/dagger-php-sdk/tree/v1.0.0-beta.33"
             },
-            "time": "2026-12-03T12:56:35+00:00"
+            "time": "2026-12-17T14:40:17+00:00"
         },
         {
             "name": "dagger/module-clients",
@@ -165,11 +165,11 @@
             "dist": {
                 "type": "path",
                 "url": "./sdk",
-                "reference": "9917b04d134f9c59e2ebef09988d0f3ddcb96eb7"
+                "reference": "4831190809cc71c302bda7cd3500b303cd0c987f"
             },
             "require": {
-                "dagger/clients-core": "1.0.0-beta.32",
-                "dagger/dagger": "1.0.0-beta.32"
+                "dagger/clients-core": "1.0.0-beta.33",
+                "dagger/dagger": "1.0.0-beta.33"
             },
             "type": "library",
             "autoload": {
@@ -335,12 +335,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "73eae5612494a60b90f7d8abc16f8d8e572e34c9"
+                "reference": "5335371468236d720111906179d3c8e5d4dfad36"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/73eae5612494a60b90f7d8abc16f8d8e572e34c9",
-                "reference": "73eae5612494a60b90f7d8abc16f8d8e572e34c9",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/5335371468236d720111906179d3c8e5d4dfad36",
+                "reference": "5335371468236d720111906179d3c8e5d4dfad36",
                 "shasum": ""
             },
             "require": {
@@ -454,7 +454,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T01:48:00+00:00"
+            "time": "2026-12-15T22:38:25+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -547,12 +547,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "6f23394b2526b93712bd77d2036243304c90beaa"
+                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/6f23394b2526b93712bd77d2036243304c90beaa",
-                "reference": "6f23394b2526b93712bd77d2036243304c90beaa",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/508025c8526a1b38b6a00e2323e574aeab168e48",
+                "reference": "508025c8526a1b38b6a00e2323e574aeab168e48",
                 "shasum": ""
             },
             "require": {
@@ -578,7 +578,6 @@
                 "ext-intl": "Convert internationalized hosts with Idna",
                 "laminas/laminas-httphandlerrunner": "Emit PSR-7 responses"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "bamarni-bin": {
@@ -661,7 +660,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-06T00:13:29+00:00"
+            "time": "2026-12-15T23:17:36+00:00"
         },
         {
             "name": "jetbrains/phpstorm-stubs",
@@ -881,12 +880,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/nette/php-generator.git",
-                "reference": "53716fead1bbf43f05917ca21b4582639c74efca"
+                "reference": "5d78b474939e6e3f0b9e0136dcb48134d17192df"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nette/php-generator/zipball/53716fead1bbf43f05917ca21b4582639c74efca",
-                "reference": "53716fead1bbf43f05917ca21b4582639c74efca",
+                "url": "https://api.github.com/repos/nette/php-generator/zipball/5d78b474939e6e3f0b9e0136dcb48134d17192df",
+                "reference": "5d78b474939e6e3f0b9e0136dcb48134d17192df",
                 "shasum": ""
             },
             "require": {
@@ -944,7 +943,7 @@
                 "issues": "https://github.com/nette/php-generator/issues",
                 "source": "https://github.com/nette/php-generator/tree/v4.2"
             },
-            "time": "2026-11-06T01:43:29+00:00"
+            "time": "2026-12-16T17:54:10+00:00"
         },
         {
             "name": "nette/utils",
@@ -1037,12 +1036,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "377f3b96a04cfd9fc0a787daf34be7eddda0fdc0"
+                "reference": "de4244d3d60edae5f385335541c455da9335fefd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/377f3b96a04cfd9fc0a787daf34be7eddda0fdc0",
-                "reference": "377f3b96a04cfd9fc0a787daf34be7eddda0fdc0",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/de4244d3d60edae5f385335541c455da9335fefd",
+                "reference": "de4244d3d60edae5f385335541c455da9335fefd",
                 "shasum": ""
             },
             "require": {
@@ -1087,7 +1086,7 @@
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
                 "source": "https://github.com/nikic/PHP-Parser/tree/master"
             },
-            "time": "2026-11-28T18:15:07+00:00"
+            "time": "2026-12-13T20:41:37+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -1095,12 +1094,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "62e995184bc8859f57ab5eab7d7e84a0f0a8c8a2"
+                "reference": "1828a1da28608bac8db534397b886ff610fd4e10"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/62e995184bc8859f57ab5eab7d7e84a0f0a8c8a2",
-                "reference": "62e995184bc8859f57ab5eab7d7e84a0f0a8c8a2",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/1828a1da28608bac8db534397b886ff610fd4e10",
+                "reference": "1828a1da28608bac8db534397b886ff610fd4e10",
                 "shasum": ""
             },
             "require": {
@@ -1135,7 +1134,7 @@
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
                 "source": "https://github.com/phpstan/phpdoc-parser/tree/2.6.x"
             },
-            "time": "2026-12-03T18:06:34+00:00"
+            "time": "2026-12-16T13:54:16+00:00"
         },
         {
             "name": "psr/container",
@@ -1479,12 +1478,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "62e349bea54876d0441167a587ad71f11f21b93a"
+                "reference": "799981a8eb491fa8dda3ba1c72394ec03ec2675b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/62e349bea54876d0441167a587ad71f11f21b93a",
-                "reference": "62e349bea54876d0441167a587ad71f11f21b93a",
+                "url": "https://api.github.com/repos/symfony/console/zipball/799981a8eb491fa8dda3ba1c72394ec03ec2675b",
+                "reference": "799981a8eb491fa8dda3ba1c72394ec03ec2675b",
                 "shasum": ""
             },
             "require": {
@@ -1569,7 +1568,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-10T07:56:29+00:00"
+            "time": "2026-12-16T13:04:20+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -2154,12 +2153,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/process.git",
-                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33"
+                "reference": "349a42298da3a10baf511a5777f33a672ef8d6b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/process/zipball/1896d3ad5212d058d68fde0b9b135ada6d327d33",
-                "reference": "1896d3ad5212d058d68fde0b9b135ada6d327d33",
+                "url": "https://api.github.com/repos/symfony/process/zipball/349a42298da3a10baf511a5777f33a672ef8d6b4",
+                "reference": "349a42298da3a10baf511a5777f33a672ef8d6b4",
                 "shasum": ""
             },
             "require": {
@@ -2211,7 +2210,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-08T08:52:26+00:00"
+            "time": "2026-12-17T21:04:56+00:00"
         },
         {
             "name": "symfony/service-contracts",
@@ -2307,12 +2306,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52"
+                "reference": "100e7141b3e7f9b4908a8a1906bfa4b42e63af94"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/49f85cd69891fc6a9ec93d05370648cf508fed52",
-                "reference": "49f85cd69891fc6a9ec93d05370648cf508fed52",
+                "url": "https://api.github.com/repos/symfony/string/zipball/100e7141b3e7f9b4908a8a1906bfa4b42e63af94",
+                "reference": "100e7141b3e7f9b4908a8a1906bfa4b42e63af94",
                 "shasum": ""
             },
             "require": {
@@ -2390,7 +2389,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-09T10:56:27+00:00"
+            "time": "2026-12-18T08:11:28+00:00"
         },
         {
             "name": "webonyx/graphql-php",
