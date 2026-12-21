@@ -7,12 +7,10 @@ require "dagger/clients/greetings/target"
 module Dagger
   module Clients
     module Greetings
-      # Before any core type loads: a core that lacks one must fail as stale, not as missing.
-      ::Dagger::Client.check_core(NAME, CORE_DIGEST, ::Dagger::Clients::Core::CORE_DIGEST)
-
       TARGET = ::Dagger::Client::Target.new(name: NAME, ref: REF, pin: PIN)
 
       autoload :Greetings, "dagger/clients/greetings/greetings"
+      autoload :GreetingsLocalDateTime, "dagger/clients/greetings/greetings_local_date_time"
 
       def self.greetings(session: nil)
         ::Dagger::Clients::Greetings::Greetings.new(::Dagger::Client.root(TARGET, "greetings", {}, session:))

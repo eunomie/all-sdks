@@ -8,6 +8,7 @@ import * as __modGreetings from "./greetings/greetings.gen.js"
 
 const __classes: Record<string, any> = {
   "Greetings": __modGreetings.Greetings,
+  "GreetingsLocalDateTime": __modGreetings.GreetingsLocalDateTime,
 }
 
 // Load a core object from its ID via node(id:) and wrap it in the matching
