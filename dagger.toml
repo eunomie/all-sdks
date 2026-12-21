@@ -106,3 +106,14 @@ source = ".dagger/modules/my-dang-mod"
 is-module = true
 name = "my-dang-mod"
 clients = ["./modules/greetings"]
+
+[modules.my-kotlin-mod]
+source = ".dagger/modules/my-kotlin-mod"
+
+[sdks.java.scopes.".dagger/modules/my-kotlin-mod"]
+is-module = true
+name = "my-kotlin-mod"
+clients = ["./modules/greetings"]
+
+[sdks.java.scopes.".dagger/modules/my-kotlin-mod".settings]
+template = "kotlin"
