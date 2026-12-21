@@ -223,6 +223,7 @@ type Entrypoint implements ModuleEntrypoint {
   """
   let requireGenerated: Void {
     let dir = currentModule.source
+    let facadeImporters = dir.search(pattern: "^\\s*(?:[^/*\\s].*)?(from|import)\\s*\\(?\\s*[\"']@dagger\\.io/dagger(/[^\"']*)?[\"']", paths: ["src"], globs: ["*.ts", "*.mts", "*.cts", "*.tsx"], filesOnly: true).{{filePath}}.map { hit => hit.filePath }
     if (dir.exists("entrypoint/__dagger.dispatch.ts") == false) {
       raise "module \"my-ts-mod\" cannot run: the generated file \"entrypoint/__dagger.dispatch.ts\" is missing. Run `dagger generate` and commit what it writes."
     } else if (dir.exists("clients/loader.gen.ts") == false) {
@@ -231,6 +232,8 @@ type Entrypoint implements ModuleEntrypoint {
       raise "module \"my-ts-mod\" cannot run: the generated file \"package.json\" is missing. Run `dagger generate` and commit what it writes."
     } else if (dir.exists("tsconfig.json") == false) {
       raise "module \"my-ts-mod\" cannot run: the generated file \"tsconfig.json\" is missing. Run `dagger generate` and commit what it writes."
+    } else if (facadeImporters.length > 0) {
+      raise "module \"my-ts-mod\" cannot run: @dagger.io/dagger, which this scope does not generate, is imported by " + facadeImporters.join(", ") + ". Set globalClient = true in the scope's settings in dagger.toml and run `dagger generate`, or import dag as core from @dagger.io/core, the decorators from @dagger.io/module and each dependency from @dagger.io/<name>."
     } else {
       null
     }
