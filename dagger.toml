@@ -34,7 +34,7 @@ source = "dagger.io/sdk/go@v1.15.0"
 module = "go-sdk"
 
 [modules.php-sdk]
-source = "dagger.io/sdk/php@v1.7.0"
+source = "dagger.io/sdk/php@v1.8.0"
 
 [sdks.php]
 module = "php-sdk"
