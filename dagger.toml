@@ -117,3 +117,14 @@ clients = ["./modules/greetings"]
 
 [sdks.java.scopes.".dagger/modules/my-kotlin-mod".settings]
 template = "kotlin"
+
+[modules.my-clojure-mod]
+source = ".dagger/modules/my-clojure-mod"
+
+[sdks.java.scopes.".dagger/modules/my-clojure-mod"]
+is-module = true
+name = "my-clojure-mod"
+clients = ["./modules/greetings"]
+
+[sdks.java.scopes.".dagger/modules/my-clojure-mod".settings]
+template = "clojure"
