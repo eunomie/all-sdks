@@ -28,7 +28,7 @@ source = "dagger.io/sdk/python@v1.14.0"
 module = "python-sdk"
 
 [modules.go-sdk]
-source = "dagger.io/sdk/go@v1.14.0"
+source = "dagger.io/sdk/go@v1.15.0"
 
 [sdks.go]
 module = "go-sdk"
