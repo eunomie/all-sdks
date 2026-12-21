@@ -234,18 +234,18 @@
                 <dependency>
                     <groupId>io.dagger</groupId>
                     <artifactId>dagger-clients-core</artifactId>
-                    <version>1.0.0-beta.34</version>
+                    <version>1.0.0</version>
                 </dependency>
                 <dependency>
                     <groupId>io.dagger</groupId>
                     <artifactId>dagger-java-annotation-processor</artifactId>
-                    <version>1.0.0-beta.34</version>
+                    <version>1.0.0</version>
                     <scope>provided</scope>
                 </dependency>
                 <dependency>
                     <groupId>io.dagger</groupId>
                     <artifactId>dagger-clojure</artifactId>
-                    <version>1.0.0-beta.34</version>
+                    <version>1.0.0</version>
                 </dependency>
             </dependencies>
         </profile>

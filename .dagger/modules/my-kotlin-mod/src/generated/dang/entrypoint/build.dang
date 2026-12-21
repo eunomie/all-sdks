@@ -35,7 +35,7 @@ type JavaModuleBuild {
     )
     let named = module
       .withEnvVariable("_DAGGER_JAVA_SDK_MODULE_NAME", "my-kotlin-mod")
-      .withEnvVariable("_DAGGER_JAVA_SDK_CLIENT_VERSION", "v1.0.0-beta.34")
+      .withEnvVariable("_DAGGER_JAVA_SDK_CLIENT_VERSION", "v1.0.0")
     # The processor writes the entrypoint again, under target/, and the
     # committed one is compared with it.
     let packaged = named
