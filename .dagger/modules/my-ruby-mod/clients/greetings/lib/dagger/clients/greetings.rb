@@ -10,7 +10,6 @@ module Dagger
       TARGET = ::Dagger::Client::Target.new(name: NAME, ref: REF, pin: PIN)
 
       autoload :Greetings, "dagger/clients/greetings/greetings"
-      autoload :GreetingsLocalDateTime, "dagger/clients/greetings/greetings_local_date_time"
 
       def self.greetings(session: nil)
         ::Dagger::Clients::Greetings::Greetings.new(::Dagger::Client.root(TARGET, "greetings", {}, session:))

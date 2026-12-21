@@ -6,7 +6,7 @@
 [modules]
 
 [modules.dang-sdk]
-source = "dagger.io/sdk/dang@v1.1.1"
+source = "dagger.io/sdk/dang@v1.2.0"
 
 [sdks.dang]
 module = "dang-sdk"

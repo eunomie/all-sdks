@@ -1,9 +1,1 @@
 name = "my-dang-mod"
-engineVersion = "v1.0.0-beta.33"
-
-[runtime]
-source = "dang"
-
-[[dependencies]]
-name = "greetings"
-source = "../../../modules/greetings"
