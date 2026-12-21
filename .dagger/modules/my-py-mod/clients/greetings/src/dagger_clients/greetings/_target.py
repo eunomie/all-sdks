@@ -3,4 +3,4 @@
 NAME = "greetings"
 REF = "/modules/greetings"
 PIN = None
-CORE_DIGEST = "sha256:f2eb4a353a72cb92a663d726b2ec52ccf39d1e3acaac5550b080eaefbdf35c0f"
+CORE_DIGEST = "sha256:9a422e8622837e363fd1eda5fd9ba92c46312e3a39479c3891099d0f42ce580e"

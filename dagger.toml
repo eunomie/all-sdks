@@ -6,7 +6,7 @@
 [modules]
 
 [modules.dang-sdk]
-source = "dagger.io/sdk/dang@v1.1.1"
+source = "dagger.io/sdk/dang@v1.2.0"
 
 [sdks.dang]
 module = "dang-sdk"
@@ -16,37 +16,37 @@ is-module = true
 clients = ["github.com/eunomie/daggerverse/glow"]
 
 [modules.ruby-sdk]
-source = "dagger.io/sdk/ruby@v1.7.1"
+source = "dagger.io/sdk/ruby@v1.8.0"
 
 [sdks.ruby]
 module = "ruby-sdk"
 
 [modules.python-sdk]
-source = "dagger.io/sdk/python@v1.13.1"
+source = "dagger.io/sdk/python@v1.14.0"
 
 [sdks.python]
 module = "python-sdk"
 
 [modules.go-sdk]
-source = "dagger.io/sdk/go@v1.14.0"
+source = "dagger.io/sdk/go@v1.15.0"
 
 [sdks.go]
 module = "go-sdk"
 
 [modules.php-sdk]
-source = "dagger.io/sdk/php@v1.7.0"
+source = "dagger.io/sdk/php@v1.8.0"
 
 [sdks.php]
 module = "php-sdk"
 
 [modules.java-sdk]
-source = "dagger.io/sdk/java@v1.8.0"
+source = "dagger.io/sdk/java@v1.9.0"
 
 [sdks.java]
 module = "java-sdk"
 
 [modules.typescript-sdk]
-source = "dagger.io/sdk/typescript@main"
+source = "dagger.io/sdk/typescript@v1.9.0"
 
 [sdks.typescript]
 module = "typescript-sdk"
@@ -106,3 +106,25 @@ source = ".dagger/modules/my-dang-mod"
 is-module = true
 name = "my-dang-mod"
 clients = ["./modules/greetings"]
+
+[modules.my-kotlin-mod]
+source = ".dagger/modules/my-kotlin-mod"
+
+[sdks.java.scopes.".dagger/modules/my-kotlin-mod"]
+is-module = true
+name = "my-kotlin-mod"
+clients = ["./modules/greetings"]
+
+[sdks.java.scopes.".dagger/modules/my-kotlin-mod".settings]
+template = "kotlin"
+
+[modules.my-clojure-mod]
+source = ".dagger/modules/my-clojure-mod"
+
+[sdks.java.scopes.".dagger/modules/my-clojure-mod"]
+is-module = true
+name = "my-clojure-mod"
+clients = ["./modules/greetings"]
+
+[sdks.java.scopes.".dagger/modules/my-clojure-mod".settings]
+template = "clojure"

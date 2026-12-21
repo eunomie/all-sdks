@@ -1,4 +1,5 @@
-import { dag, Workspace, Directory, Container, object, func } from "@dagger.io/dagger"
+import { dag as core, Workspace, Directory, Container } from "@dagger.io/core"
+import { object, func } from "@dagger.io/module"
 import { greetings } from "@dagger.io/greetings"
 
 @object()
@@ -22,7 +23,7 @@ export class MyTsMod {
   /** A container with the source mounted, ready to build on. */
   @func()
   container(): Container {
-    return dag
+    return core
       .container()
       .from(this.baseImageAddress)
       .withDirectory("/src", this.source)

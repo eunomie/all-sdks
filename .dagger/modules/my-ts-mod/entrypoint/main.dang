@@ -33,22 +33,22 @@ type Entrypoint implements ModuleEntrypoint {
   pub types: [TypeDef!]! {
     [
       typeDef
-        .withObject("MyTsMod", sourceMap: sourceMap("src/index.ts", 5, 14))
+        .withObject("MyTsMod", sourceMap: sourceMap("src/index.ts", 6, 14))
         .withFunction(
           function("container", typeDef.withObject("Container"))
             .withDescription("A container with the source mounted, ready to build on.")
-            .withSourceMap(sourceMap("src/index.ts", 24, 3)),
+            .withSourceMap(sourceMap("src/index.ts", 25, 3)),
         )
         .withFunction(
           function("sayHello", typeDef.withKind(TypeDefKind.STRING_KIND))
-            .withSourceMap(sourceMap("src/index.ts", 33, 9))
-            .withArg("name", typeDef.withKind(TypeDefKind.STRING_KIND), sourceMap: sourceMap("src/index.ts", 33, 18)),
+            .withSourceMap(sourceMap("src/index.ts", 34, 9))
+            .withArg("name", typeDef.withKind(TypeDefKind.STRING_KIND), sourceMap: sourceMap("src/index.ts", 34, 18)),
         )
-        .withField("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("src/index.ts", 8, 3))
+        .withField("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), description: "Image the build runs on.", sourceMap: sourceMap("src/index.ts", 9, 3))
         .withConstructor(
           function("", typeDef.withObject("MyTsMod"))
-            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("src/index.ts", 13, 5))
-            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON), sourceMap: sourceMap("src/index.ts", 14, 5)),
+            .withArg("ws", typeDef.withObject("Workspace"), sourceMap: sourceMap("src/index.ts", 14, 5))
+            .withArg("baseImageAddress", typeDef.withKind(TypeDefKind.STRING_KIND), defaultValue: ("\"alpine:3.21\"" :: Dagger.JSON), sourceMap: sourceMap("src/index.ts", 15, 5)),
         ),
     ]
   }
@@ -223,6 +223,7 @@ type Entrypoint implements ModuleEntrypoint {
   """
   let requireGenerated: Void {
     let dir = currentModule.source
+    let facadeImporters = dir.search(pattern: "^\\s*(?:[^/*\\s].*)?(from|import)\\s*\\(?\\s*[\"']@dagger\\.io/dagger(/[^\"']*)?[\"']", paths: ["src"], globs: ["*.ts", "*.mts", "*.cts", "*.tsx"], filesOnly: true).{{filePath}}.map { hit => hit.filePath }
     if (dir.exists("entrypoint/__dagger.dispatch.ts") == false) {
       raise "module \"my-ts-mod\" cannot run: the generated file \"entrypoint/__dagger.dispatch.ts\" is missing. Run `dagger generate` and commit what it writes."
     } else if (dir.exists("clients/loader.gen.ts") == false) {
@@ -231,6 +232,8 @@ type Entrypoint implements ModuleEntrypoint {
       raise "module \"my-ts-mod\" cannot run: the generated file \"package.json\" is missing. Run `dagger generate` and commit what it writes."
     } else if (dir.exists("tsconfig.json") == false) {
       raise "module \"my-ts-mod\" cannot run: the generated file \"tsconfig.json\" is missing. Run `dagger generate` and commit what it writes."
+    } else if (facadeImporters.length > 0) {
+      raise "module \"my-ts-mod\" cannot run: @dagger.io/dagger, which this scope does not generate, is imported by " + facadeImporters.join(", ") + ". Set globalClient = true in the scope's settings in dagger.toml and run `dagger generate`, or import dag as core from @dagger.io/core, the decorators from @dagger.io/module and each dependency from @dagger.io/<name>."
     } else {
       null
     }

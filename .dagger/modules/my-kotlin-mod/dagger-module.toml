@@ -1,0 +1,5 @@
+name = "my-kotlin-mod"
+
+[entrypoint]
+kind = "dang"
+source = "./src/generated/dang/entrypoint"

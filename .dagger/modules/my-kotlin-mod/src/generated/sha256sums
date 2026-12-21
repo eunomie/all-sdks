@@ -1,0 +1,5 @@
+cfa54998109672cdf74b9be110f2b380b498e971431966fe90e5daaea5ee710d  clients/greetings/src/main/java/io/dagger/client/modules/greetings/Greetings.java
+1fbec18ec97bffad4b7d2b353eef72c617b3a20ed72195978fdc70d82f21b6b8  src/generated/dang/entrypoint/build.dang
+42f2782d293ba72e5aa39c98b79303f5ae9d4e3fc3cd7964d8f9a612175bf81a  src/generated/dang/entrypoint/dang.toml
+2dcb6d52412eff9768bcd1306d76043f8da34702cefb2662eb0ecd76c3ba4c44  src/generated/dang/entrypoint/main.dang
+47e77d9587e989c697dafaef59fc01ee74ec27c5451ba9f098f028d41d69699c  src/generated/java/io/dagger/gen/entrypoint/Entrypoint.java
