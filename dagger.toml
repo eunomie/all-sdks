@@ -46,7 +46,7 @@ source = "dagger.io/sdk/java@v1.9.0"
 module = "java-sdk"
 
 [modules.typescript-sdk]
-source = "dagger.io/sdk/typescript@main"
+source = "dagger.io/sdk/typescript@e2c5afc04dc66775b57d148b1ae2dd5eade901b6"
 
 [sdks.typescript]
 module = "typescript-sdk"

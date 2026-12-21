@@ -34,6 +34,7 @@
 ["","git-sha",["github.com/dagger/sdk-helpers","refs/tags/v1.0.16"],"c28ce7c751e8f6b21d9f1a7fd71efe856c146c6b"]
 ["","git-sha",["github.com/dagger/typescript-sdk","main"],"232b003776abb25f6dc118a2205855e0dc009a8e"]
 ["","git-sha",["github.com/dagger/typescript-sdk","refs/tags/v1.4.0"],"90a4d4e1b80caf2ed5713bfcf6f36974dc8a5fa5"]
+["","git-sha",["github.com/dagger/typescript-sdk","target-beta-34"],"26c395732abc4c38dad6811e7ee9ac1764d36d6d"]
 ["","git-sha",["github.com/eunomie/daggerverse","main"],"3ea7507fb8f2677f06bf00fabb0c4355196e3199"]
 ["","git-sha",["github.com/eunomie/daggerverse","refs/heads/main"],"3ea7507fb8f2677f06bf00fabb0c4355196e3199"]
 ["","oci-sha",["docker.io/library/alpine:3.21"],"sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab"]

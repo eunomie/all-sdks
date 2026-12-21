@@ -1,4 +1,5 @@
-import { dag, Workspace, Directory, Container, object, func } from "@dagger.io/dagger"
+import { dag, Workspace, Directory, Container } from "@dagger.io/core"
+import { object, func } from "@dagger.io/module"
 import { greetings } from "@dagger.io/greetings"
 
 @object()
