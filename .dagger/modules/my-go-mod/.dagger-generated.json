@@ -4,6 +4,6 @@
     "cmd/my-go-mod-dispatch/main.go": "158f35f1868299b97d4313ea59cc5e97f15a1def1cbf4fc7b6d2c0c7bd3de771",
     "dagger.gen.go": "8abdfffc2024e337116263efda74424e82a6a411b7c1823ee66c33c6faf8ca46",
     "internal/dagger/dagger.gen.go": "e1e5c2107fafd199e0bccc1a63eee647efc71d77457807f26b6643f3bffa0f3a",
-    "internal/dagger/entrypoint/main.dang": "72515abab4f4bf465b3df68490d0c9a9cf90c564ef2317f22a247e641643a8e7"
+    "internal/dagger/entrypoint/main.dang": "5f193efb222630345fbce2093d084de1ea072adb06d7eaaffaa34e4afb8e3847"
   }
 }

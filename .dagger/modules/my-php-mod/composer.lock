@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2bc1d3268ae3128a690458f0a1a0a11a",
+    "content-hash": "b71d4b1e64e8fc6fb6504b1227e7c722",
     "packages": [
         {
             "name": "carnage/php-graphql-client",
@@ -71,20 +71,20 @@
         },
         {
             "name": "dagger/clients-core",
-            "version": "v1.0.0-beta.34",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dagger/dagger-php-clients-core.git",
-                "reference": "dea92152cc68e297eea559a5ed3c2bb71894c586"
+                "reference": "9c70062a34da5a9b15bde6934ddb139d5fd0c3f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dagger/dagger-php-clients-core/zipball/dea92152cc68e297eea559a5ed3c2bb71894c586",
-                "reference": "dea92152cc68e297eea559a5ed3c2bb71894c586",
+                "url": "https://api.github.com/repos/dagger/dagger-php-clients-core/zipball/9c70062a34da5a9b15bde6934ddb139d5fd0c3f9",
+                "reference": "9c70062a34da5a9b15bde6934ddb139d5fd0c3f9",
                 "shasum": ""
             },
             "require": {
-                "dagger/dagger": "1.0.0-beta.34",
+                "dagger/dagger": "1.0.0",
                 "php": ">=8.2"
             },
             "type": "library",
@@ -101,22 +101,22 @@
             "homepage": "https://dagger.io",
             "support": {
                 "issues": "https://github.com/dagger/dagger-php-clients-core/issues",
-                "source": "https://github.com/dagger/dagger-php-clients-core/tree/v1.0.0-beta.34"
+                "source": "https://github.com/dagger/dagger-php-clients-core/tree/v1.0.0"
             },
-            "time": "2026-12-21T08:58:13+00:00"
+            "time": "2026-12-21T19:53:39+00:00"
         },
         {
             "name": "dagger/dagger",
-            "version": "v1.0.0-beta.34",
+            "version": "v1.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/dagger/dagger-php-sdk.git",
-                "reference": "ffe048d6057ddc27208a71276f6a9b6e356cf62e"
+                "reference": "2b6e29776726744cf62a41a2fcf1e3be3aa22d77"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dagger/dagger-php-sdk/zipball/ffe048d6057ddc27208a71276f6a9b6e356cf62e",
-                "reference": "ffe048d6057ddc27208a71276f6a9b6e356cf62e",
+                "url": "https://api.github.com/repos/dagger/dagger-php-sdk/zipball/2b6e29776726744cf62a41a2fcf1e3be3aa22d77",
+                "reference": "2b6e29776726744cf62a41a2fcf1e3be3aa22d77",
                 "shasum": ""
             },
             "require": {
@@ -155,9 +155,9 @@
             "description": "Dagger PHP SDK",
             "homepage": "https://dagger.io",
             "support": {
-                "source": "https://github.com/dagger/dagger-php-sdk/tree/v1.0.0-beta.34"
+                "source": "https://github.com/dagger/dagger-php-sdk/tree/v1.0.0"
             },
-            "time": "2026-12-17T22:35:36+00:00"
+            "time": "2026-12-21T12:16:17+00:00"
         },
         {
             "name": "dagger/module-clients",
@@ -165,11 +165,11 @@
             "dist": {
                 "type": "path",
                 "url": "./sdk",
-                "reference": "f4996aa7215321746b6bcb0a31b4d2f420f4608a"
+                "reference": "49035862e8f42ce46e8712f779995071cf7f5552"
             },
             "require": {
-                "dagger/clients-core": "1.0.0-beta.34",
-                "dagger/dagger": "1.0.0-beta.34"
+                "dagger/clients-core": "1.0.0",
+                "dagger/dagger": "1.0.0"
             },
             "type": "library",
             "autoload": {
